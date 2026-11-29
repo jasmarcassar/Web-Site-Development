@@ -1,3 +1,4 @@
+
 .grid-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -49,7 +50,7 @@
       }
     }
     
-    @media (min-width: 801px) {
+    @media (min-width: 601px) {
       .media-query-box {
         background-color: rgb(181, 237, 255);
       }
@@ -60,7 +61,7 @@
       list-style: none;
     }
     
-    @media (max-width: 800px) {
+    @media (max-width: 600px) {
       .responsive-nav .nav-list {
         display: none;
       }
