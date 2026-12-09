@@ -76,6 +76,13 @@ p {
     .about-jas-rolyn label {
       color: #315341;
     } 
+
+    .about-jas-rolyn iframe {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
     
     h1 {
       font-size: 38px;
